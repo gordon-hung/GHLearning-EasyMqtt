@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easymqtt**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-mqtt-sample**.
 
 ## Read the README first
 
@@ -15,14 +15,14 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easymqtt`
-- Solution: `GHLearning.EasyMqtt.sln`
+- GitHub: `gordon-hung/ghlearning-mqtt-sample`
+- Solution: `GHLearning.MqttSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasyMqtt.CollectorCenter/GHLearning.EasyMqtt.CollectorCenter.csproj` (web)
-  - `src/GHLearning.EasyMqtt.Sensor/GHLearning.EasyMqtt.Sensor.csproj` (web)
-  - `src/GHLearning.EasyMqtt/GHLearning.EasyMqtt.csproj` (library/app)
+  - `src/GHLearning.MqttSample.CollectorCenter/GHLearning.MqttSample.CollectorCenter.csproj` (web)
+  - `src/GHLearning.MqttSample.Sensor/GHLearning.MqttSample.Sensor.csproj` (web)
+  - `src/GHLearning.MqttSample/GHLearning.MqttSample.csproj` (library/app)
 
 ## Build and test
 

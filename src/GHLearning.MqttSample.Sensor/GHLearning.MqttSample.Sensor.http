@@ -1,0 +1,6 @@
+@GHLearning.MqttSample.Sensor_HostAddress = http://localhost:5161
+
+GET {{GHLearning.MqttSample.Sensor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

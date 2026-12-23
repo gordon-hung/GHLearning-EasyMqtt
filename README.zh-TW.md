@@ -1,4 +1,4 @@
-# ghlearning-easymqtt
+# ghlearning-mqtt-sample
 
 [English](README.md) | **繁體中文**
 
@@ -8,9 +8,9 @@
 
 | 專案 | 角色 |
 |---|---|
-| `GHLearning.EasyMqtt` | 函式庫：`IMqttClient`、`AddEasyMqttClient(...)`，發佈用的 topic **enqueue filter** 與訂閱用的 topic **received filter／handler**，以及追蹤用的訊息處理器。 |
-| `GHLearning.EasyMqtt.Sensor` | 發佈端 Web API。`POST /api/Temperature` 發佈到 `home/temperature/data`；`POST /api/Humidity` 發佈到 `home/humidity/data`。 |
-| `GHLearning.EasyMqtt.CollectorCenter` | 訂閱端。由 `TemperatureReceivedHandle` 與 `HumidityReceivedHandle` 處理收到的訊息。 |
+| `GHLearning.MqttSample` | 函式庫：`IMqttClient`、`AddEasyMqttClient(...)`，發佈用的 topic **enqueue filter** 與訂閱用的 topic **received filter／handler**，以及追蹤用的訊息處理器。 |
+| `GHLearning.MqttSample.Sensor` | 發佈端 Web API。`POST /api/Temperature` 發佈到 `home/temperature/data`；`POST /api/Humidity` 發佈到 `home/humidity/data`。 |
+| `GHLearning.MqttSample.CollectorCenter` | 訂閱端。由 `TemperatureReceivedHandle` 與 `HumidityReceivedHandle` 處理收到的訊息。 |
 
 ```
 Sensor  --發佈-->  MQTT broker (localhost:1883)  --訂閱-->  CollectorCenter
@@ -37,8 +37,8 @@ docker run -d --name mosquitto -p 1883:1883 eclipse-mosquitto
 
 ```bash
 dotnet build
-dotnet run --project src/GHLearning.EasyMqtt.CollectorCenter
-dotnet run --project src/GHLearning.EasyMqtt.Sensor
+dotnet run --project src/GHLearning.MqttSample.CollectorCenter
+dotnet run --project src/GHLearning.MqttSample.Sensor
 ```
 
 OTLP 端點由 `appsettings.json` 的 `OtelExporterOtlpEndpoint` 設定。

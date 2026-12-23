@@ -1,6 +1,0 @@
-@GHLearning.EasyMqtt.CollectorCenter_HostAddress = http://localhost:5120
-
-GET {{GHLearning.EasyMqtt.CollectorCenter_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

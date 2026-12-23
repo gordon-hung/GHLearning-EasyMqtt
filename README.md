@@ -1,4 +1,4 @@
-# ghlearning-easymqtt
+# ghlearning-mqtt-sample
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -8,9 +8,9 @@ An **MQTT** publish/subscribe sample built on [MQTTnet](https://github.com/dotne
 
 | Project | Role |
 |---|---|
-| `GHLearning.EasyMqtt` | Library: `IMqttClient`, `AddEasyMqttClient(...)`, topic **enqueue filters** for publishing and topic **received filters/handlers** for subscribing, plus a tracing message handler. |
-| `GHLearning.EasyMqtt.Sensor` | Publisher Web API. `POST /api/Temperature` publishes to `home/temperature/data`; `POST /api/Humidity` publishes to `home/humidity/data`. |
-| `GHLearning.EasyMqtt.CollectorCenter` | Subscriber. `TemperatureReceivedHandle` and `HumidityReceivedHandle` process the received messages. |
+| `GHLearning.MqttSample` | Library: `IMqttClient`, `AddEasyMqttClient(...)`, topic **enqueue filters** for publishing and topic **received filters/handlers** for subscribing, plus a tracing message handler. |
+| `GHLearning.MqttSample.Sensor` | Publisher Web API. `POST /api/Temperature` publishes to `home/temperature/data`; `POST /api/Humidity` publishes to `home/humidity/data`. |
+| `GHLearning.MqttSample.CollectorCenter` | Subscriber. `TemperatureReceivedHandle` and `HumidityReceivedHandle` process the received messages. |
 
 ```
 Sensor  --publish-->  MQTT broker (localhost:1883)  --subscribe-->  CollectorCenter
@@ -37,8 +37,8 @@ Run both apps in separate terminals and post readings to the Sensor API:
 
 ```bash
 dotnet build
-dotnet run --project src/GHLearning.EasyMqtt.CollectorCenter
-dotnet run --project src/GHLearning.EasyMqtt.Sensor
+dotnet run --project src/GHLearning.MqttSample.CollectorCenter
+dotnet run --project src/GHLearning.MqttSample.Sensor
 ```
 
 The OTLP endpoint is configured with `OtelExporterOtlpEndpoint` in `appsettings.json`.
